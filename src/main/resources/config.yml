@@ -1,0 +1,17 @@
+settings:
+  cooldown: 5
+  log-to-op: true
+  log-to-console: true
+
+commands:
+  fire:
+    triggers:
+      - "🔥"
+      - "!fire"
+    commands:
+      - "execute at %owner% run summon lightning_bolt"
+  heal:
+    triggers:
+      - "!heal"
+    commands:
+      - "effect give %owner% minecraft:regeneration 5 2"

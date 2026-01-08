@@ -1,0 +1,11 @@
+name: ChatLinkEvents
+main: com.example.chatlink.ChatLinkEvents
+version: 1.0.0
+api-version: '1.21'
+commands:
+  chatlink:
+    description: Link a live stream URL to trigger events
+    usage: /chatlink <url|off|status>
+permissions:
+  chatlink.use:
+    default: true
